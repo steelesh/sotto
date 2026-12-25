@@ -39,6 +39,7 @@ return function(r)
   g.Directory = { fg = r.form }
   g.Bold = { bold = true }
   g.Italic = { underline = true }
+  g.BoldItalic = { link = "Italic" }
   g.debugPC = { bg = r.tint_add }
   g.debugBreakpoint = { fg = r.sharp }
   g.NvimInternalError = { fg = r.pitch, bg = r.sharp }
